@@ -17,7 +17,16 @@ class SavoryTrailApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
-        colorSchemeSeed: Colors.teal,
+        colorSchemeSeed: Colors.deepOrange, // CHANGED
+        appBarTheme: const AppBarTheme( // CHANGED (all top bars)
+          backgroundColor: Colors.deepOrange,
+          foregroundColor: Colors.white,
+        ),
+        bottomNavigationBarTheme: const BottomNavigationBarThemeData( // CHANGED (bottom bar)
+          backgroundColor: Colors.deepOrange,
+          selectedItemColor: Colors.white,
+          unselectedItemColor: Colors.white70,
+        ),
       ),
       home: const MainNavigationShell(),
     );
